@@ -84,7 +84,7 @@ public class RiceCropBlock extends CropBlock implements SimpleWaterloggedBlock
     // display crop with water in it, when waterlogged
     @Override
     public FluidState getFluidState(BlockState state) {
-        return state.getValue(WATERLOGGED) ? Fluids.WATER.getSource(false) : super.getFluidState(state);
+        return state.getValue(WATERLOGGED) ? Fluids.WATER.getSource() : super.getFluidState(state);
     }
 
     // handle water flow through the crops
